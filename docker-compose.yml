@@ -1,0 +1,12 @@
+services:
+  app:
+    build: ./app
+    ports:
+      - "3000:3000"
+    environment:
+      - FAIL_EVERY_N=3
+    volumes:
+      - repro-data:/data
+
+volumes:
+  repro-data:
